@@ -8,9 +8,18 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        figtree: ["var(--font-figtree)", "sans-serif"],
+      },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        brand: {
+          blue: "#0099ff",
+          purple: "#7b5cfa",
+          "purple-light": "#c9c3ff",
+          dark: "#101011",
+          gray: "#6062666",
+          "gray-light": "#e8e8ed",
+        },
       },
     },
   },
